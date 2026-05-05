@@ -1,0 +1,23 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://b80q7rfyiy5d5"]
+
+[ext_resource type="Shader" uid="uid://crif7tgr4d365" path="res://texel-lit.gdshader" id="1_ta2xa"]
+[ext_resource type="Texture2D" uid="uid://cjx5yp6xaghqv" path="res://mustang_texture-2.png" id="2_77vvw"]
+[ext_resource type="Texture2D" uid="uid://dd7v55bh52dy6" path="res://normal-map.png" id="3_wpeil"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_ta2xa")
+shader_parameter/albedo = Color(1, 1, 1, 1)
+shader_parameter/texture_albedo = ExtResource("2_77vvw")
+shader_parameter/point_size = 0.0
+shader_parameter/slider = 0.0
+shader_parameter/texture_normal = ExtResource("3_wpeil")
+shader_parameter/roughness = 0.0
+shader_parameter/metallic_texture_channel = Vector4(0, 0, 0, 0)
+shader_parameter/specular = 5.0
+shader_parameter/metallic = 0.0
+shader_parameter/cel_bands = 3.0
+shader_parameter/uv1_scale = Vector3(1, 1, 1)
+shader_parameter/uv1_offset = Vector3(0, 0, 0)
+shader_parameter/uv2_scale = Vector3(0, 0, 0)
+shader_parameter/uv2_offset = Vector3(0, 0, 0)
